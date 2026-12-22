@@ -13,6 +13,12 @@ dialog.modal{border:0;border-radius:22px;padding:0;width:min(780px,calc(100% - 2
 </style>
 </head>
 <body>
+  <div id="captcha-gate" ...>
+     ...
+  </div>
+  <script ...></script>
+  <script> ... </script>
+</body>
 <header class="topbar"><nav class="nav"><div class="brand"><div class="logo">✚</div><span>Saulyq</span></div><div class="navlinks"><a href="#pressure" data-i="navPressure">Қан қысымы</a><a href="#diabetes" data-i="navFood">Тамақтану</a><a href="#daily" data-i="navDaily">Күнделікті күтім</a><a href="#labs" data-i="navLabs">Анализдер</a></div><select id="language" class="lang" aria-label="Language"><option value="kk">ҚАЗ</option><option value="ru">РУС</option><option value="en">ENG</option></select><div id="userBox" style="display:none;align-items:center;gap:10px"><span id="userName" style="font-size:13px;font-weight:700;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span><button class="btn btn-soft" style="padding:9px 12px;font-size:13px" onclick="signOut()">Шығу</button></div></nav></header>
 <main class="wrap">
 <section class="hero"><div><div class="eyebrow" data-i="eyebrow">САНАЛЫ ӨМІР · САУ ДЕНЕ</div><h1 data-i="heroTitle">Денсаулығыңыз — күнделікті таңдауыңыз.</h1><p data-i="heroText">Өзіңізді бақылаңыз, пайдалы әдеттер қалыптастырыңыз және денсаулық туралы ақпаратты бір жерден алыңыз.</p><div class="hero-actions"><button class="btn btn-white" onclick="document.querySelector('#pressure').scrollIntoView({behavior:'smooth'})" data-i="measure">Қысымды тексеру</button><button class="btn btn-ghost" onclick="document.querySelector('#daily').scrollIntoView({behavior:'smooth'})" data-i="dailyCheck">Бүгінгі сауалнама</button></div></div><div class="hero-art">🩺💚</div></section>
